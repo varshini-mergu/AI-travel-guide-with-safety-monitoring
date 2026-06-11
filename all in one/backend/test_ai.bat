@@ -1,0 +1,6 @@
+echo "Testing Itinerary..."
+curl -X POST http://localhost:5000/api/ai/itinerary -H "Content-Type: application/json" -d "{\"destination\": \"Goa\", \"days\": 3, \"budget\": \"Medium\", \"travelStyle\": \"Relaxation\", \"interests\": \"Beaches\"}"
+echo "\n\nTesting Travel Tips..."
+curl -X POST http://localhost:5000/api/ai/travel-tips -H "Content-Type: application/json" -d "{\"destination\": \"Manali\"}"
+echo "\n\nTesting Budget..."
+curl -X POST http://localhost:5000/api/ai/budget-estimate -H "Content-Type: application/json" -d "{\"destination\": \"Kerala\", \"days\": 5, \"travelers\": 2, \"budgetLevel\": \"Medium\"}"

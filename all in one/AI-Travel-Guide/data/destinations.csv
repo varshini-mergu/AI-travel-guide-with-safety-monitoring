@@ -1,0 +1,101 @@
+destination_id,place,city,country,continent,category,budget_level,best_season,avg_cost_per_day,popularity_score,rating,description,family_friendly,adventure_score,nightlife_score,culture_score,nature_score
+0,Delhi,Delhi,India,Asia,City,Medium,Autumn,273,1.9,4.5,Capital city with rich history and iconic monuments like Red Fort.,0,10,3,8,7
+1,Jaipur,Jaipur,India,Asia,Cultural,Medium,Winter,83,3.6,4.7,"The Pink City, famous for its majestic palaces and forts.",0,9,9,3,10
+2,Shimla,Shimla,India,Asia,Mountain,Medium,Winter,228,8.0,4.4,"Queen of hills, perfect for a colonial-era vibe and views.",0,8,6,2,2
+3,Shimla,Shimla,India,Asia,Mountain,Medium,Winter,58,9.8,4.4,"Queen of hills, perfect for a colonial-era vibe and views.",0,3,8,9,5
+4,Mumbai,Mumbai,India,Asia,City,Medium,Winter,241,9.3,4.6,"The city that never sleeps, home to Bollywood and Marine Drive.",0,5,7,10,1
+5,Delhi,Delhi,India,Asia,City,Medium,Autumn,99,8.9,4.5,Capital city with rich history and iconic monuments like Red Fort.,0,4,1,1,9
+6,Pondicherry,Pondicherry,India,Asia,Cultural,Medium,Winter,148,4.0,4.5,French colony vibe with beautiful beaches and spiritual centers.,0,6,6,8,1
+7,Hampi,Hampi,India,Asia,Historical,Low,Winter,67,9.2,4.8,UNESCO World Heritage site with ancient ruins of Vijayanagara empire.,1,1,2,9,6
+8,Jaipur,Jaipur,India,Asia,Cultural,Medium,Winter,47,9.3,4.7,"The Pink City, famous for its majestic palaces and forts.",1,8,8,7,6
+9,Pondicherry,Pondicherry,India,Asia,Cultural,Medium,Winter,44,8.2,4.5,French colony vibe with beautiful beaches and spiritual centers.,0,2,4,5,5
+10,Ladakh,Ladakh,India,Asia,Adventure,High,Summer,34,1.3,4.9,"Stunning landscapes, high-altitude passes, and Buddhist monasteries.",0,8,4,4,10
+11,Hampi,Hampi,India,Asia,Historical,Low,Winter,292,8.3,4.8,UNESCO World Heritage site with ancient ruins of Vijayanagara empire.,0,8,1,5,5
+12,Jaipur,Jaipur,India,Asia,Cultural,Medium,Winter,127,4.1,4.7,"The Pink City, famous for its majestic palaces and forts.",1,4,3,3,1
+13,Manali,Manali,India,Asia,Mountain,Medium,Winter,169,2.8,4.7,Scenic hill station perfect for adventure and snow lovers.,0,6,9,7,6
+14,Pondicherry,Pondicherry,India,Asia,Cultural,Medium,Winter,57,2.4,4.5,French colony vibe with beautiful beaches and spiritual centers.,0,10,1,8,6
+15,Goa,Goa,India,Asia,Beach,Medium,Winter,205,1.2,4.8,"Paradise for beach lovers, famous for nightlife and seafood.",0,1,4,10,1
+16,Manali,Manali,India,Asia,Mountain,Medium,Winter,259,1.2,4.7,Scenic hill station perfect for adventure and snow lovers.,0,9,8,6,9
+17,Kerala,Kerala,India,Asia,Nature,Medium,Spring,69,5.4,4.9,"God's own country, famous for backwaters and lush greenery.",0,4,1,4,8
+18,Hampi,Hampi,India,Asia,Historical,Low,Winter,267,5.9,4.8,UNESCO World Heritage site with ancient ruins of Vijayanagara empire.,1,8,3,9,4
+19,Mumbai,Mumbai,India,Asia,City,Medium,Winter,195,9.8,4.6,"The city that never sleeps, home to Bollywood and Marine Drive.",0,2,10,6,6
+20,Jaipur,Jaipur,India,Asia,Cultural,Medium,Winter,291,4.2,4.7,"The Pink City, famous for its majestic palaces and forts.",0,3,4,10,5
+21,Udaipur,Udaipur,India,Asia,Cultural,High,Winter,183,3.9,4.8,"City of Lakes, known for its romantic palaces and heritage hotels.",1,8,5,10,3
+22,Mumbai,Mumbai,India,Asia,City,Medium,Winter,126,9.8,4.6,"The city that never sleeps, home to Bollywood and Marine Drive.",0,5,5,4,8
+23,Mumbai,Mumbai,India,Asia,City,Medium,Winter,296,6.8,4.6,"The city that never sleeps, home to Bollywood and Marine Drive.",0,3,5,4,7
+24,Munnar,Munnar,India,Asia,Nature,Medium,Spring,178,7.8,4.7,Rolling hills and tea plantations in the Western Ghats.,0,1,10,2,9
+25,Ladakh,Ladakh,India,Asia,Adventure,High,Summer,111,1.4,4.9,"Stunning landscapes, high-altitude passes, and Buddhist monasteries.",1,1,7,7,1
+26,Varanasi,Varanasi,India,Asia,Cultural,Low,Winter,176,6.3,4.6,"Spiritual capital of India, famous for its Ghats and evening Aarti.",1,6,3,10,9
+27,Hampi,Hampi,India,Asia,Historical,Low,Winter,275,6.3,4.8,UNESCO World Heritage site with ancient ruins of Vijayanagara empire.,0,4,7,10,5
+28,Rishikesh,Rishikesh,India,Asia,Adventure,Low,Spring,108,1.7,4.7,Yoga capital and adventure hub for river rafting and bungee jumping.,0,5,7,9,3
+29,Jaipur,Jaipur,India,Asia,Cultural,Medium,Winter,287,7.5,4.7,"The Pink City, famous for its majestic palaces and forts.",1,5,2,7,9
+30,Delhi,Delhi,India,Asia,City,Medium,Autumn,95,3.2,4.5,Capital city with rich history and iconic monuments like Red Fort.,1,1,5,10,2
+31,Jaipur,Jaipur,India,Asia,Cultural,Medium,Winter,30,5.7,4.7,"The Pink City, famous for its majestic palaces and forts.",0,4,1,4,7
+32,Delhi,Delhi,India,Asia,City,Medium,Autumn,205,9.0,4.5,Capital city with rich history and iconic monuments like Red Fort.,0,2,9,8,8
+33,Rishikesh,Rishikesh,India,Asia,Adventure,Low,Spring,148,3.7,4.7,Yoga capital and adventure hub for river rafting and bungee jumping.,1,8,10,10,8
+34,Shimla,Shimla,India,Asia,Mountain,Medium,Winter,58,2.5,4.4,"Queen of hills, perfect for a colonial-era vibe and views.",1,5,6,7,8
+35,Rishikesh,Rishikesh,India,Asia,Adventure,Low,Spring,94,6.7,4.7,Yoga capital and adventure hub for river rafting and bungee jumping.,0,7,6,10,2
+36,Munnar,Munnar,India,Asia,Nature,Medium,Spring,230,9.6,4.7,Rolling hills and tea plantations in the Western Ghats.,1,5,7,2,10
+37,Udaipur,Udaipur,India,Asia,Cultural,High,Winter,76,7.5,4.8,"City of Lakes, known for its romantic palaces and heritage hotels.",0,8,4,1,1
+38,Mumbai,Mumbai,India,Asia,City,Medium,Winter,293,9.8,4.6,"The city that never sleeps, home to Bollywood and Marine Drive.",0,1,9,7,8
+39,Goa,Goa,India,Asia,Beach,Medium,Winter,284,6.3,4.8,"Paradise for beach lovers, famous for nightlife and seafood.",1,8,2,1,1
+40,Delhi,Delhi,India,Asia,City,Medium,Autumn,56,8.0,4.5,Capital city with rich history and iconic monuments like Red Fort.,0,6,10,10,8
+41,Goa,Goa,India,Asia,Beach,Medium,Winter,229,6.9,4.8,"Paradise for beach lovers, famous for nightlife and seafood.",0,2,4,2,10
+42,Kerala,Kerala,India,Asia,Nature,Medium,Spring,205,6.6,4.9,"God's own country, famous for backwaters and lush greenery.",0,4,4,8,4
+43,Manali,Manali,India,Asia,Mountain,Medium,Winter,262,1.6,4.7,Scenic hill station perfect for adventure and snow lovers.,1,5,8,3,10
+44,Goa,Goa,India,Asia,Beach,Medium,Winter,230,2.8,4.8,"Paradise for beach lovers, famous for nightlife and seafood.",1,9,9,2,8
+45,Agra,Agra,India,Asia,Historical,Medium,Winter,216,9.4,4.9,"Home to the Taj Mahal, one of the seven wonders of the world.",1,4,2,9,5
+46,Mumbai,Mumbai,India,Asia,City,Medium,Winter,163,8.6,4.6,"The city that never sleeps, home to Bollywood and Marine Drive.",1,8,6,1,10
+47,Varanasi,Varanasi,India,Asia,Cultural,Low,Winter,238,8.1,4.6,"Spiritual capital of India, famous for its Ghats and evening Aarti.",1,10,7,2,2
+48,Agra,Agra,India,Asia,Historical,Medium,Winter,243,8.0,4.9,"Home to the Taj Mahal, one of the seven wonders of the world.",0,9,4,2,7
+49,Delhi,Delhi,India,Asia,City,Medium,Autumn,88,8.1,4.5,Capital city with rich history and iconic monuments like Red Fort.,0,5,2,8,2
+50,Agra,Agra,India,Asia,Historical,Medium,Winter,44,6.7,4.9,"Home to the Taj Mahal, one of the seven wonders of the world.",0,6,5,5,4
+51,Jaipur,Jaipur,India,Asia,Cultural,Medium,Winter,269,7.7,4.7,"The Pink City, famous for its majestic palaces and forts.",0,6,9,6,9
+52,Varanasi,Varanasi,India,Asia,Cultural,Low,Winter,150,4.5,4.6,"Spiritual capital of India, famous for its Ghats and evening Aarti.",1,7,4,3,3
+53,Varanasi,Varanasi,India,Asia,Cultural,Low,Winter,108,5.0,4.6,"Spiritual capital of India, famous for its Ghats and evening Aarti.",1,9,8,3,4
+54,Jaipur,Jaipur,India,Asia,Cultural,Medium,Winter,181,2.1,4.7,"The Pink City, famous for its majestic palaces and forts.",0,5,5,4,10
+55,Munnar,Munnar,India,Asia,Nature,Medium,Spring,35,9.6,4.7,Rolling hills and tea plantations in the Western Ghats.,0,10,1,5,7
+56,Munnar,Munnar,India,Asia,Nature,Medium,Spring,126,8.2,4.7,Rolling hills and tea plantations in the Western Ghats.,1,2,7,7,5
+57,Mumbai,Mumbai,India,Asia,City,Medium,Winter,85,1.1,4.6,"The city that never sleeps, home to Bollywood and Marine Drive.",1,6,4,7,7
+58,Agra,Agra,India,Asia,Historical,Medium,Winter,298,8.9,4.9,"Home to the Taj Mahal, one of the seven wonders of the world.",0,6,10,5,8
+59,Kerala,Kerala,India,Asia,Nature,Medium,Spring,171,7.4,4.9,"God's own country, famous for backwaters and lush greenery.",1,9,3,2,2
+60,Shimla,Shimla,India,Asia,Mountain,Medium,Winter,92,3.2,4.4,"Queen of hills, perfect for a colonial-era vibe and views.",1,3,8,7,8
+61,Goa,Goa,India,Asia,Beach,Medium,Winter,286,9.0,4.8,"Paradise for beach lovers, famous for nightlife and seafood.",0,6,5,3,4
+62,Pondicherry,Pondicherry,India,Asia,Cultural,Medium,Winter,157,1.2,4.5,French colony vibe with beautiful beaches and spiritual centers.,0,4,3,6,10
+63,Agra,Agra,India,Asia,Historical,Medium,Winter,210,7.4,4.9,"Home to the Taj Mahal, one of the seven wonders of the world.",0,7,9,1,8
+64,Kerala,Kerala,India,Asia,Nature,Medium,Spring,181,3.3,4.9,"God's own country, famous for backwaters and lush greenery.",1,1,1,2,3
+65,Delhi,Delhi,India,Asia,City,Medium,Autumn,222,4.5,4.5,Capital city with rich history and iconic monuments like Red Fort.,0,9,6,8,8
+66,Ladakh,Ladakh,India,Asia,Adventure,High,Summer,55,6.4,4.9,"Stunning landscapes, high-altitude passes, and Buddhist monasteries.",0,10,8,10,5
+67,Pondicherry,Pondicherry,India,Asia,Cultural,Medium,Winter,94,7.0,4.5,French colony vibe with beautiful beaches and spiritual centers.,0,1,9,3,5
+68,Munnar,Munnar,India,Asia,Nature,Medium,Spring,101,2.4,4.7,Rolling hills and tea plantations in the Western Ghats.,0,6,4,10,4
+69,Varanasi,Varanasi,India,Asia,Cultural,Low,Winter,144,6.0,4.6,"Spiritual capital of India, famous for its Ghats and evening Aarti.",1,6,3,1,9
+70,Kerala,Kerala,India,Asia,Nature,Medium,Spring,129,9.3,4.9,"God's own country, famous for backwaters and lush greenery.",0,6,1,5,10
+71,Manali,Manali,India,Asia,Mountain,Medium,Winter,50,9.6,4.7,Scenic hill station perfect for adventure and snow lovers.,1,4,4,9,10
+72,Pondicherry,Pondicherry,India,Asia,Cultural,Medium,Winter,96,9.4,4.5,French colony vibe with beautiful beaches and spiritual centers.,1,7,10,4,2
+73,Goa,Goa,India,Asia,Beach,Medium,Winter,290,4.9,4.8,"Paradise for beach lovers, famous for nightlife and seafood.",0,10,6,5,10
+74,Varanasi,Varanasi,India,Asia,Cultural,Low,Winter,119,9.1,4.6,"Spiritual capital of India, famous for its Ghats and evening Aarti.",0,8,9,2,4
+75,Varanasi,Varanasi,India,Asia,Cultural,Low,Winter,285,5.5,4.6,"Spiritual capital of India, famous for its Ghats and evening Aarti.",0,8,3,10,3
+76,Goa,Goa,India,Asia,Beach,Medium,Winter,200,5.6,4.8,"Paradise for beach lovers, famous for nightlife and seafood.",1,9,6,7,8
+77,Jaipur,Jaipur,India,Asia,Cultural,Medium,Winter,250,6.2,4.7,"The Pink City, famous for its majestic palaces and forts.",0,2,8,7,5
+78,Hampi,Hampi,India,Asia,Historical,Low,Winter,98,7.2,4.8,UNESCO World Heritage site with ancient ruins of Vijayanagara empire.,1,1,5,7,6
+79,Ladakh,Ladakh,India,Asia,Adventure,High,Summer,206,1.6,4.9,"Stunning landscapes, high-altitude passes, and Buddhist monasteries.",0,1,9,5,9
+80,Goa,Goa,India,Asia,Beach,Medium,Winter,139,3.7,4.8,"Paradise for beach lovers, famous for nightlife and seafood.",0,8,4,9,10
+81,Rishikesh,Rishikesh,India,Asia,Adventure,Low,Spring,131,9.9,4.7,Yoga capital and adventure hub for river rafting and bungee jumping.,1,5,10,2,2
+82,Delhi,Delhi,India,Asia,City,Medium,Autumn,282,9.7,4.5,Capital city with rich history and iconic monuments like Red Fort.,1,8,3,5,10
+83,Pondicherry,Pondicherry,India,Asia,Cultural,Medium,Winter,241,2.9,4.5,French colony vibe with beautiful beaches and spiritual centers.,1,2,9,7,7
+84,Hampi,Hampi,India,Asia,Historical,Low,Winter,235,8.2,4.8,UNESCO World Heritage site with ancient ruins of Vijayanagara empire.,1,2,10,7,10
+85,Munnar,Munnar,India,Asia,Nature,Medium,Spring,229,1.4,4.7,Rolling hills and tea plantations in the Western Ghats.,1,5,10,1,8
+86,Goa,Goa,India,Asia,Beach,Medium,Winter,185,6.1,4.8,"Paradise for beach lovers, famous for nightlife and seafood.",0,5,3,8,5
+87,Agra,Agra,India,Asia,Historical,Medium,Winter,183,2.6,4.9,"Home to the Taj Mahal, one of the seven wonders of the world.",1,9,6,8,1
+88,Goa,Goa,India,Asia,Beach,Medium,Winter,195,5.7,4.8,"Paradise for beach lovers, famous for nightlife and seafood.",0,6,7,2,6
+89,Ladakh,Ladakh,India,Asia,Adventure,High,Summer,57,8.1,4.9,"Stunning landscapes, high-altitude passes, and Buddhist monasteries.",1,8,10,1,9
+90,Munnar,Munnar,India,Asia,Nature,Medium,Spring,165,4.8,4.7,Rolling hills and tea plantations in the Western Ghats.,1,4,6,9,3
+91,Pondicherry,Pondicherry,India,Asia,Cultural,Medium,Winter,168,3.8,4.5,French colony vibe with beautiful beaches and spiritual centers.,0,3,7,9,3
+92,Mumbai,Mumbai,India,Asia,City,Medium,Winter,223,6.3,4.6,"The city that never sleeps, home to Bollywood and Marine Drive.",1,9,8,9,1
+93,Jaipur,Jaipur,India,Asia,Cultural,Medium,Winter,31,2.9,4.7,"The Pink City, famous for its majestic palaces and forts.",0,10,9,7,8
+94,Hampi,Hampi,India,Asia,Historical,Low,Winter,114,5.5,4.8,UNESCO World Heritage site with ancient ruins of Vijayanagara empire.,1,5,8,8,7
+95,Rishikesh,Rishikesh,India,Asia,Adventure,Low,Spring,39,4.1,4.7,Yoga capital and adventure hub for river rafting and bungee jumping.,1,1,5,9,1
+96,Hampi,Hampi,India,Asia,Historical,Low,Winter,296,5.6,4.8,UNESCO World Heritage site with ancient ruins of Vijayanagara empire.,1,1,5,8,8
+97,Jaipur,Jaipur,India,Asia,Cultural,Medium,Winter,131,3.5,4.7,"The Pink City, famous for its majestic palaces and forts.",0,4,3,8,4
+98,Varanasi,Varanasi,India,Asia,Cultural,Low,Winter,90,9.2,4.6,"Spiritual capital of India, famous for its Ghats and evening Aarti.",1,8,5,7,9
+99,Udaipur,Udaipur,India,Asia,Cultural,High,Winter,128,7.8,4.8,"City of Lakes, known for its romantic palaces and heritage hotels.",1,5,10,2,6
